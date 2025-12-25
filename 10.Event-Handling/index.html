@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events</title>
+    <style>
+        .btn {
+            padding: 10px 35px;
+            font-weight: 700;
+            cursor: pointer;
+            /* background: #000; */
+            background-color: cadetblue;
+            border-radius: 10px;
+            border: 0;
+            outline: none;
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        body {
+            padding-top: 120px;
+            display: flex;
+            background-color: rgba(5, 5, 6, 0.714);
+        }
+
+        div {
+            border-radius: 20px;
+            background: #e9e6e6;
+            box-shadow: 5px 10px 15px black;
+            width: 500px;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            margin: auto;
+        }
+
+        h2 {
+            text-transform: capitalize;
+        }
+        input{
+            display: none;
+        }
+        
+    </style>
+</head>
+
+<body>
+
+
+    <div>
+        <h1>Events</h1>
+        <button class="btn">Change</button>
+    </div>
+
+
+
+
+    <!-- <input  type="text" name="" id="" placeholder="Type Something..."> -->
+
+    <div>
+        <h2>Select one</h2>
+        <select class="btn">
+            <option selected disabled>Choose Any One</option>
+            <option value="apple">Apple</option>
+            <option value="banana">Banana</option>
+            <option value="orange">Orange</option>
+            <option value="pears">Pears</option>
+        </select>
+    </div>
+
+    <div>
+        <input type="file" name="" id="">
+        <div>
+            <button id="upload" class="btn">Upload File</button>
+        </div>
+    </div>
+
+
+    
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
